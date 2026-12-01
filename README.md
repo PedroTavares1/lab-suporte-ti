@@ -14,6 +14,7 @@ Runbooks escritos a partir de problemas reproduzidos em máquinas virtuais (Wind
 | 03 | [Não consigo imprimir](runbooks/03-impressora-nao-imprime.md) | Windows 11 | 03/11/2026 |
 | 04 | [O computador está lento](runbooks/04-computador-lento.md) | Windows 11 | 04/11/2026 |
 | 05 | [O disco está cheio](runbooks/05-disco-cheio.md) | Windows 11 | 03/11/2026 |
+| 05 | [O disco está cheio](runbooks/05-disco-cheio-ubuntu.md) | Ubuntu 26.04 | 01/12/2026 |
 | 06 | [Apaguei um arquivo importante](runbooks/06-apaguei-um-arquivo-importante.md) | Windows 11 | 05/11/2026 |
 | 07 | [Preciso instalar um programa](runbooks/07-preciso-instalar-um-programa.md) | Windows 11 | 11/11/2026 |
 | 08 | [Preciso do inventário das máquinas](runbooks/08-preciso-do-inventario-das-maquinas.md) | Windows 11 | 11/11/2026 |
@@ -43,6 +44,7 @@ Runbooks (step-by-step support guides) written from problems I reproduced on vir
 | 03 | [Cannot print](runbooks/03-impressora-nao-imprime.md) (in Portuguese) | Windows 11 | 2026-11-03 |
 | 04 | [The computer is slow](runbooks/04-computador-lento.md) (in Portuguese) | Windows 11 | 2026-11-04 |
 | 05 | [The disk is full](runbooks/05-disco-cheio.md) (in Portuguese) | Windows 11 | 2026-11-03 |
+| 05 | [The disk is full](runbooks/05-disco-cheio-ubuntu.md) (in Portuguese) | Ubuntu 26.04 | 2026-12-01 |
 | 06 | [I deleted an important file](runbooks/06-apaguei-um-arquivo-importante.md) (in Portuguese) | Windows 11 | 2026-11-05 |
 | 07 | [I need to install a program](runbooks/07-preciso-instalar-um-programa.md) (in Portuguese) | Windows 11 | 2026-11-11 |
 | 08 | [I need an inventory of the machines](runbooks/08-preciso-do-inventario-das-maquinas.md) (in Portuguese) | Windows 11 | 2026-11-11 |
